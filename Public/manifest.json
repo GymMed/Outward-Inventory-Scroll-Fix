@@ -1,0 +1,9 @@
+{
+	"name": "Inventory_Scroll_Fix",
+	"version_number": "1.0.0",
+	"website_url": "https://github.com/GymMed/Outward-Inventory-Scroll-Fix",
+	"description": "Makes long item and skill descriptions scroll one page at a time (smoothly) instead of jumping to the top or bottom. Also fixes stuck scrolling in some menus.",
+	"dependencies": [
+		"BepInEx-BepInExPack_Outward-5.4.19"
+	]
+}
